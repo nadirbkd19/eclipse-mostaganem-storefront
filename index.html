@@ -1,0 +1,2289 @@
+<!-- ... existing code ... -->
+    <meta name="theme-color" content="#6E1A2A" />
+    <meta
+      name="description"
+      content="ECLIPSE — Gothic leather bracelets and Y2K vintage necklaces crafted for Algerian youth. Based in Mostaganem (27), Stop Desk delivery across 58 wilayas via Anderson."
+    />
+    <title>ECLIPSE — Mostaganem · Silver &amp; Leather Editorial</title>
+
+    <!-- Fonts: Playfair Display (Editorial Serif) + DM Sans (UI) + Cairo (Arabic RTL) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f5f3ed;
+        --cream: #edeae1;
+        --burgundy: #6e1a2a;
+        --burgundy-deep: #4e101c;
+        --ink: #1c1a19;
+        --ink-soft: #242120;
+        --ink-deep: #141211;
+        --muted: #6f6a66;
+        --pewter: #6e6966;
+        --silver: #c9c3ba;
+        --line: rgba(28, 26, 25, 0.14);
+        --line-light: rgba(245, 243, 237, 0.2);
+        --serif: "Playfair Display", Georgia, serif;
+        --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        --arabic: "Cairo", "DM Sans", sans-serif;
+        --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      html[dir="rtl"] body {
+        font-family: var(--arabic);
+      }
+      html[dir="rtl"] h1,
+      html[dir="rtl"] h2,
+      html[dir="rtl"] blockquote {
+        font-family: var(--arabic);
+        letter-spacing: 0;
+        line-height: 1.24;
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button, input, select {
+        font: inherit;
+        color: inherit;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .skip-link {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 80;
+        background: var(--paper);
+        color: var(--ink);
+        padding: 10px 16px;
+        border: 1px solid var(--ink);
+        font-size: 12px;
+        transform: translateY(-180%);
+      }
+      .skip-link:focus { transform: translateY(0); }
+
+      /* ---------------- HEADER ---------------- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        height: 80px;
+        padding: 0 6.5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(245, 243, 237, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--sans);
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.24em;
+        color: var(--burgundy);
+        white-space: nowrap;
+      }
+      .wordmark-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border: 1px solid rgba(110, 26, 42, 0.28);
+        background: var(--cream);
+        border-radius: 2px;
+      }
+
+      .primary-nav {
+        display: flex;
+        align-items: center;
+        gap: clamp(18px, 2.8vw, 38px);
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+      .primary-nav a:not(.nav-order) {
+        padding: 4px 0;
+        transition: color 0.2s ease;
+      }
+      .primary-nav a:not(.nav-order):hover {
+        color: var(--burgundy);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .lang-toggle {
+        background: transparent;
+        border: 1px solid var(--line);
+        padding: 8px 12px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        cursor: pointer;
+        transition: border-color 0.2s, color 0.2s;
+      }
+      .lang-toggle:hover {
+        border-color: var(--burgundy);
+        color: var(--burgundy);
+      }
+
+      .bag-btn {
+        background: transparent;
+        border: 1px solid var(--ink);
+        padding: 8px 14px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: background 0.25s var(--ease), color 0.25s var(--ease);
+      }
+      .bag-btn:hover {
+        background: var(--burgundy);
+        border-color: var(--burgundy);
+        color: var(--paper);
+      }
+
+      .nav-order {
+        padding: 10px 16px;
+        border: 1px solid var(--burgundy);
+        background: var(--burgundy);
+        color: var(--paper);
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        transition: background 0.25s, color 0.25s;
+      }
+      .nav-order:hover {
+        background: transparent;
+        color: var(--burgundy);
+      }
+
+      .menu-toggle {
+        display: none;
+        background: transparent;
+        border: 0;
+        padding: 8px;
+        cursor: pointer;
+        gap: 5px;
+      }
+      .menu-toggle span:not(.sr-only) {
+        display: block;
+        width: 22px;
+        height: 1px;
+        background: var(--ink);
+        transition: transform 0.2s ease;
+      }
+
+      /* ---------------- HERO ---------------- */
+      .hero {
+        position: relative;
+        min-height: clamp(610px, 85svh, 820px);
+        background: linear-gradient(155deg, #f7f5ef 0%, #ede8dc 62%, #e4dcd0 100%);
+        color: var(--ink);
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 2;
+        width: min(1180px, 87%);
+        margin: 0 auto;
+        padding: 56px 0 78px;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 48px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 20px;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-size: 10px;
+        font-weight: 600;
+        color: var(--burgundy);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .eyebrow-line {
+        display: inline-block;
+        width: 30px;
+        height: 1px;
+        background: var(--burgundy);
+      }
+      .eyebrow-light {
+        color: #e4cfd4;
+      }
+      .eyebrow-light .eyebrow-line {
+        background: #e4cfd4;
+      }
+
+      h1, h2, blockquote {
+        font-family: var(--serif);
+        font-weight: 400;
+        margin: 0;
+      }
+
+      .hero h1 {
+        font-size: clamp(46px, 6.8vw, 90px);
+        line-height: 1.03;
+        letter-spacing: -0.04em;
+        color: var(--ink);
+      }
+      .hero h1 em,
+      h2 em {
+        font-style: italic;
+        font-weight: 400;
+        color: var(--burgundy);
+      }
+
+      .hero-copy {
+        margin: 22px 0 30px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.85;
+        max-width: 440px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 22px;
+        min-height: 50px;
+        padding: 0 22px;
+        border: 1px solid transparent;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+      }
+      .button-burgundy {
+        background: var(--burgundy);
+        color: var(--paper);
+      }
+      .button-burgundy:hover {
+        background: var(--burgundy-deep);
+      }
+      .button-light {
+        background: var(--paper);
+        color: var(--ink);
+      }
+      .button-light:hover {
+        background: transparent;
+        color: var(--paper);
+        border-color: rgba(245, 243, 237, 0.75);
+      }
+      .button-dark {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .button-dark:hover {
+        background: var(--burgundy);
+        border-color: var(--burgundy);
+      }
+
+      .text-link {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        border-bottom: 1px solid var(--ink);
+        padding-bottom: 6px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      /* Hero Logo Crest Frame */
+      .hero-crest {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: 34px 28px 26px;
+        position: relative;
+        box-shadow: 0 24px 60px rgba(28, 26, 25, 0.08);
+      }
+      .hero-crest-svg {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .hero-crest-meta {
+        margin-top: 22px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .hero-crest-meta strong {
+        color: var(--burgundy);
+        font-weight: 700;
+      }
+
+      .hero-footer-bar {
+        position: absolute;
+        z-index: 2;
+        bottom: 22px;
+        left: 6.5%;
+        right: 6.5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 9px;
+        letter-spacing: 0.16em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+      .hero-scroll {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .hero-scroll span {
+        display: inline-block;
+        width: 30px;
+        height: 1px;
+        background: var(--burgundy);
+      }
+
+      /* ---------------- LAYOUT HELPERS ---------------- */
+      .section-wrap {
+        width: min(1180px, 87%);
+        margin: 0 auto;
+      }
+
+      /* ---------------- EDITORIAL STORY ---------------- */
+      .intro {
+        display: grid;
+        grid-template-columns: 64px 1fr 1.05fr;
+        gap: 36px;
+        align-items: center;
+        padding: 120px 0 124px;
+      }
+      .intro-mark {
+        font-size: 34px;
+        color: var(--burgundy);
+        align-self: start;
+        line-height: 1;
+      }
+      .intro h2,
+      .section-heading h2,
+      .delivery-copy h2 {
+        font-size: clamp(34px, 4vw, 52px);
+        line-height: 1.13;
+        letter-spacing: -0.03em;
+      }
+      .intro-copy > p:not(.eyebrow),
+      .delivery-copy > p:not(.eyebrow) {
+        color: var(--muted);
+        font-size: 13.5px;
+        line-height: 1.9;
+        max-width: 420px;
+        margin: 22px 0 26px;
+      }
+      .underlined-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        border-bottom: 1px solid var(--burgundy);
+        color: var(--burgundy);
+        padding-bottom: 7px;
+      }
+
+      .editorial-plate {
+        background: var(--cream);
+        border: 1px solid var(--line);
+        padding: 20px;
+        position: relative;
+      }
+      .photo-note {
+        position: absolute;
+        inset-inline-end: -12px;
+        bottom: 18px;
+        background: var(--burgundy);
+        color: var(--paper);
+        padding: 10px 15px;
+        font-size: 9px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      /* ---------------- COLLECTION / ALL 14 PIECES ---------------- */
+      .collection-section {
+        background: var(--cream);
+        padding: 108px 0 116px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        margin-bottom: 32px;
+      }
+      .section-heading-note {
+        margin: 0;
+        color: var(--muted);
+        font-size: 12.5px;
+        line-height: 1.75;
+        max-width: 340px;
+      }
+
+      .controls-strip {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 18px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 14px;
+        margin-bottom: 44px;
+      }
+
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 22px;
+      }
+      .filter-tab {
+        background: transparent;
+        border: 0;
+        border-bottom: 2px solid transparent;
+        padding: 4px 2px 12px;
+        margin-bottom: -16px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+        cursor: pointer;
+        transition: color 0.2s, border-color 0.2s;
+      }
+      .filter-tab:hover { color: var(--ink); }
+      .filter-tab.is-active {
+        color: var(--burgundy);
+        border-bottom-color: var(--burgundy);
+      }
+
+      .tier-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+      .tier-label {
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--muted);
+        margin-inline-end: 4px;
+      }
+      .tier-pill {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: 6px 12px;
+        font-size: 10.5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+      .tier-pill:hover { border-color: var(--burgundy); }
+      .tier-pill.is-active {
+        background: var(--burgundy);
+        border-color: var(--burgundy);
+        color: var(--paper);
+      }
+
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 36px 26px;
+        align-items: start;
+      }
+
+      .product-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: 16px;
+        transition: border-color 0.25s var(--ease), transform 0.35s var(--ease);
+      }
+      .product-card:hover {
+        border-color: rgba(110, 26, 42, 0.38);
+      }
+      .product-card.is-offset {
+        margin-top: 32px;
+      }
+
+      .product-visual-wrap {
+        position: relative;
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        background: #e5dfd3;
+        border: 1px solid var(--line);
+      }
+      .product-visual-wrap svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .product-visual-wrap img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .piece-number {
+        position: absolute;
+        top: 12px;
+        inset-inline-start: 12px;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        color: var(--paper);
+        background: var(--burgundy);
+        padding: 4px 8px;
+      }
+      .piece-tag {
+        position: absolute;
+        bottom: 12px;
+        inset-inline-start: 12px;
+        font-size: 9px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink);
+        background: rgba(245, 243, 237, 0.94);
+        border: 1px solid var(--line);
+        padding: 4px 9px;
+      }
+
+      .product-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10px;
+        padding-top: 15px;
+      }
+      .product-title {
+        margin: 0;
+        font-family: var(--serif);
+        font-size: 19px;
+        font-weight: 400;
+        line-height: 1.25;
+      }
+      html[dir="rtl"] .product-title {
+        font-family: var(--arabic);
+        font-weight: 700;
+        font-size: 16px;
+      }
+      .product-price {
+        font-family: var(--serif);
+        font-size: 15.5px;
+        font-weight: 600;
+        color: var(--burgundy);
+        white-space: nowrap;
+      }
+
+      .product-sub {
+        margin: 5px 0 12px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .bundle-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        margin-bottom: 12px;
+      }
+      .bundle-btn {
+        background: transparent;
+        border: 1px solid var(--line);
+        padding: 6px 4px;
+        font-size: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: center;
+        transition: all 0.2s ease;
+      }
+      .bundle-btn:hover { border-color: var(--burgundy); }
+      .bundle-btn.is-selected {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: var(--paper);
+      }
+
+      .add-to-bag-btn {
+        width: 100%;
+        padding: 12px 14px;
+        background: transparent;
+        border: 1px solid var(--burgundy);
+        color: var(--burgundy);
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background 0.25s var(--ease), color 0.25s var(--ease);
+      }
+      .add-to-bag-btn:hover {
+        background: var(--burgundy);
+        color: var(--paper);
+      }
+
+      .collection-footer {
+        margin-top: 60px;
+        padding-top: 26px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+      .collection-footer p {
+        margin: 0;
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 17px;
+        color: #4f4b48;
+      }
+
+      /* ---------------- QUOTE INTERLUDE ---------------- */
+      .quote-section {
+        position: relative;
+        min-height: 390px;
+        background: linear-gradient(135deg, #241317 0%, #171514 100%);
+        color: var(--paper);
+        display: grid;
+        place-items: center;
+        text-align: center;
+        overflow: hidden;
+      }
+      .quote-content {
+        position: relative;
+        z-index: 2;
+        max-width: 740px;
+        padding: 68px 24px;
+      }
+      .quote-mark {
+        display: block;
+        font-family: var(--serif);
+        font-size: 64px;
+        line-height: 0.7;
+        color: #e4cfd4;
+        margin-bottom: 18px;
+      }
+      .quote-content blockquote {
+        font-size: clamp(28px, 4.2vw, 50px);
+        line-height: 1.22;
+        margin: 0 0 20px;
+      }
+      .quote-content p {
+        margin: 0;
+        font-size: 10px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: rgba(245, 243, 237, 0.74);
+      }
+
+      /* ---------------- ANDERSON STOP DESK INFO ---------------- */
+      .delivery-section {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 8%;
+        align-items: center;
+        padding: 120px 0 124px;
+      }
+      .delivery-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        padding: 24px 0;
+        margin: 24px 0 28px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .detail-label {
+        display: block;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--burgundy);
+        margin-bottom: 8px;
+      }
+      .delivery-details p {
+        margin: 0;
+        font-size: 12.5px;
+        line-height: 1.8;
+        color: #4f4b48;
+      }
+
+      /* ---------------- COD CHECKOUT BAND ---------------- */
+      .checkout-section {
+        background: var(--ink-soft);
+        color: var(--paper);
+        position: relative;
+        overflow: hidden;
+        padding: 108px 24px 112px;
+      }
+      .checkout-decoration {
+        position: absolute;
+        inset-inline-end: -60px;
+        bottom: -160px;
+        font-size: 400px;
+        line-height: 1;
+        color: rgba(245, 243, 237, 0.03);
+        pointer-events: none;
+        user-select: none;
+      }
+      .checkout-inner {
+        width: min(690px, 100%);
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+      .checkout-inner > .eyebrow {
+        justify-content: center;
+      }
+      .checkout-inner h2 {
+        text-align: center;
+        font-size: clamp(38px, 5vw, 56px);
+        line-height: 1.08;
+      }
+      .checkout-inner h2 em {
+        color: #e4cfd4;
+      }
+      .checkout-copy {
+        text-align: center;
+        color: rgba(245, 243, 237, 0.7);
+        font-size: 13px;
+        margin: 16px 0 34px;
+      }
+
+      .checkout-summary {
+        border: 1px solid var(--line-light);
+        padding: 20px 22px;
+        margin-bottom: 30px;
+        background: rgba(20, 18, 17, 0.42);
+      }
+      .checkout-summary-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #e4cfd4;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--line-light);
+      }
+      .checkout-items-list {
+        list-style: none;
+        margin: 14px 0 0;
+        padding: 0;
+        display: grid;
+        gap: 10px;
+        font-size: 12.5px;
+      }
+      .checkout-items-list li {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .checkout-empty-note {
+        color: rgba(245, 243, 237, 0.56);
+        font-style: italic;
+        font-size: 12px;
+      }
+
+      .order-form {
+        display: grid;
+        gap: 24px;
+      }
+      .order-form label {
+        display: grid;
+        gap: 8px;
+      }
+      .order-form label > span {
+        font-size: 10px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(245, 243, 237, 0.78);
+      }
+      .order-form input,
+      .order-form select {
+        width: 100%;
+        height: 46px;
+        border: 0;
+        border-bottom: 1px solid rgba(245, 243, 237, 0.34);
+        border-radius: 0;
+        outline: 0;
+        background: transparent;
+        color: var(--paper);
+        font-size: 13px;
+      }
+      .order-form input::placeholder { color: rgba(245, 243, 237, 0.38); }
+      .order-form input:focus, .order-form select:focus { border-bottom-color: #e4cfd4; }
+      .order-form select option { background: var(--paper); color: var(--ink); }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+
+      .stop-desk-banner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        border: 1px solid rgba(228, 207, 212, 0.45);
+        background: rgba(110, 26, 42, 0.22);
+        font-size: 12px;
+      }
+      .stop-desk-banner strong {
+        color: #f3e4e8;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        font-size: 10.5px;
+      }
+
+      .totals-box {
+        border-top: 1px solid var(--line-light);
+        border-bottom: 1px solid var(--line-light);
+        padding: 18px 0;
+        display: grid;
+        gap: 10px;
+      }
+      .total-line {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12.5px;
+        color: rgba(245, 243, 237, 0.78);
+      }
+      .total-line.grand {
+        margin-top: 6px;
+        padding-top: 12px;
+        border-top: 1px dashed rgba(245, 243, 237, 0.2);
+        color: var(--paper);
+        font-size: 17px;
+        font-weight: 600;
+      }
+      .total-line.grand strong {
+        font-family: var(--serif);
+        font-size: 24px;
+        font-weight: 400;
+        color: #f3e4e8;
+      }
+
+      .form-submit {
+        width: 100%;
+        justify-content: center;
+        min-height: 54px;
+      }
+      .form-message {
+        margin: 0;
+        text-align: center;
+        font-size: 12.5px;
+        color: #e4cfd4;
+        min-height: 1.2em;
+      }
+      .form-message.is-error { color: #f6b4a6; }
+
+      /* ---------------- CONFIRMATION MODAL ---------------- */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 70;
+        background: rgba(14, 12, 11, 0.72);
+        backdrop-filter: blur(4px);
+        display: grid;
+        place-items: center;
+        padding: 20px;
+      }
+      .modal-backdrop[hidden] { display: none; }
+      .modal-card {
+        width: min(460px, 100%);
+        background: var(--paper);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        padding: 32px 28px;
+        text-align: center;
+      }
+      .modal-card h3 {
+        margin: 0 0 10px;
+        font-family: var(--serif);
+        font-size: 28px;
+        color: var(--burgundy);
+      }
+      .modal-card p {
+        margin: 0 0 22px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .modal-actions {
+        display: grid;
+        gap: 10px;
+      }
+
+      /* ---------------- BAG DRAWER ---------------- */
+      .drawer-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(14, 12, 11, 0.55);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+      .drawer-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+      .bag-drawer {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        inset-inline-end: 0;
+        z-index: 55;
+        width: min(420px, 92vw);
+        background: var(--paper);
+        color: var(--ink);
+        border-inline-start: 1px solid var(--line);
+        display: flex;
+        flex-direction: column;
+        transform: translateX(100%);
+        transition: transform 0.38s var(--ease);
+      }
+      html[dir="rtl"] .bag-drawer { transform: translateX(-100%); }
+      .bag-drawer.is-open { transform: translateX(0); }
+
+      .drawer-header {
+        padding: 22px 24px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .drawer-header h3 {
+        margin: 0;
+        font-family: var(--serif);
+        font-size: 22px;
+        color: var(--burgundy);
+      }
+      .drawer-close {
+        background: transparent;
+        border: 0;
+        font-size: 22px;
+        cursor: pointer;
+        padding: 4px 8px;
+      }
+      .drawer-body {
+        flex: 1;
+        overflow-y: auto;
+        padding: 18px 24px;
+      }
+      .bag-empty {
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+        padding: 56px 10px;
+      }
+      .bag-item {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .bag-item-title {
+        font-family: var(--serif);
+        font-size: 15.5px;
+        margin: 0 0 4px;
+      }
+      .bag-item-meta {
+        font-size: 11px;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+      .bag-item-controls {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .qty-stepper {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid var(--line);
+      }
+      .qty-stepper button {
+        background: transparent;
+        border: 0;
+        width: 28px;
+        height: 28px;
+        cursor: pointer;
+      }
+      .qty-stepper span {
+        min-width: 26px;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .remove-btn {
+        background: transparent;
+        border: 0;
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--burgundy);
+        cursor: pointer;
+      }
+      .drawer-footer {
+        padding: 20px 24px 24px;
+        border-top: 1px solid var(--line);
+        background: var(--cream);
+        display: grid;
+        gap: 12px;
+      }
+      .drawer-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-size: 12px;
+      }
+      .drawer-row strong {
+        font-family: var(--serif);
+        font-size: 19px;
+        color: var(--burgundy);
+      }
+
+      /* ---------------- TOAST ---------------- */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%) translateY(20px);
+        z-index: 80;
+        background: var(--burgundy);
+        color: var(--paper);
+        padding: 12px 20px;
+        font-size: 11.5px;
+        letter-spacing: 0.06em;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease, transform 0.25s var(--ease);
+      }
+      .toast.is-visible {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+
+      /* ---------------- FOOTER ---------------- */
+      .site-footer {
+        background: var(--ink-deep);
+        color: var(--paper);
+        padding: 50px 6.5% 28px;
+        text-align: center;
+      }
+      .footer-wordmark {
+        justify-content: center;
+        color: var(--paper);
+      }
+      .site-footer > p {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 15px;
+        color: rgba(245, 243, 237, 0.64);
+        margin: 14px 0 34px;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(245, 243, 237, 0.14);
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        color: rgba(245, 243, 237, 0.58);
+      }
+
+      /* ---------------- RESPONSIVE ---------------- */
+      @media (max-width: 980px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          padding-top: 38px;
+        }
+        .hero-crest {
+          max-width: 420px;
+        }
+        .intro,
+        .delivery-section {
+          grid-template-columns: 1fr;
+          padding: 84px 0;
+        }
+        .intro-mark { display: none; }
+        .product-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .product-card.is-offset { margin-top: 0; }
+      }
+
+      @media (max-width: 720px) {
+        .site-header {
+          height: 68px;
+          padding: 0 5%;
+        }
+        .primary-nav {
+          display: none;
+          position: absolute;
+          top: 68px;
+          left: 0;
+          right: 0;
+          background: var(--paper);
+          border-bottom: 1px solid var(--line);
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 14px 5% 22px;
+        }
+        .primary-nav.is-open { display: flex; }
+        .primary-nav a:not(.nav-order) {
+          padding: 14px 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .primary-nav .nav-order {
+          margin-top: 14px;
+          text-align: center;
+        }
+        .menu-toggle { display: grid; }
+        .product-grid { grid-template-columns: 1fr; gap: 26px; }
+        .form-row { grid-template-columns: 1fr; }
+        .collection-footer { flex-direction: column; align-items: flex-start; }
+        .hero-footer-bar { flex-direction: column; align-items: flex-start; gap: 6px; }
+        .hero-scroll { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="ECLIPSE home">
+        <span class="wordmark-badge" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" fill="#6E1A2A" />
+          </svg>
+        </span>
+        <span>ECLIPSE</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#collection" data-i18n="navCollection">Collection</a>
+        <a href="#story" data-i18n="navStory">Story</a>
+        <a href="#delivery" data-i18n="navDelivery">Anderson Stop Desk</a>
+        <a class="nav-order" href="#order" data-i18n="navOrder">Order ↗</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button">EN | AR</button>
+        <button class="bag-btn" id="open-bag-btn" type="button">
+          <span data-i18n="bagLabel">Bag</span> (<span id="bag-count">0</span>)
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Open navigation</span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="heroEyebrow">MOSTAGANEM (27) · 58 WILAYAS STOP DESK</span>
+            </p>
+            <h1 id="hero-title">
+              <span data-i18n="heroLine1">Dark leather,</span><br />
+              <em data-i18n="heroLine2">Y2K silver.</em>
+            </h1>
+            <p class="hero-copy" data-i18n="heroCopy">
+              Gothic leather bracelets and vintage celestial necklaces curated for Algerian youth. Stop Desk delivery across all 58 wilayas via Anderson.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-burgundy" href="#collection">
+                <span data-i18n="heroCta">Shop All 14 Pieces</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="#order">
+                <span data-i18n="heroSecondary">COD Checkout</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-crest">
+            <!-- Condensed burgundy ECLIPSE emblem matching the uploaded logo -->
+            <svg class="hero-crest-svg" viewBox="0 0 420 140" role="img" aria-label="ECLIPSE burgundy logo mark">
+              <rect width="420" height="140" fill="#F5F3ED" />
+              <text
+                x="210"
+                y="108"
+                text-anchor="middle"
+                fill="#6E1A2A"
+                font-family="Impact, 'Arial Narrow', 'DM Sans', sans-serif"
+                font-size="104"
+                font-weight="900"
+                letter-spacing="4"
+                textLength="388"
+                lengthAdjust="spacingAndGlyphs"
+              >ECLIPSE</text>
+            </svg>
+            <div class="hero-crest-meta">
+              <span data-i18n="crestOrigin">Origin · Mostaganem</span>
+              <strong data-i18n="crestCourier">Anderson Stop Desk</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-footer-bar">
+          <span class="hero-scroll"><span></span> <span data-i18n="heroScroll">SCROLL TO CATALOG</span></span>
+          <span data-i18n="heroBarRight">FREE STOP DESK ON NECKLACES &amp; 4-PC BRACELET SETS</span>
+        </div>
+      </section>
+
+      <!-- EDITORIAL STORY -->
+      <section class="intro section-wrap" id="story">
+        <div class="intro-mark" aria-hidden="true">✦</div>
+        <div class="intro-copy">
+          <p class="eyebrow" data-i18n="storyEyebrow">Editorial restraint</p>
+          <h2>
+            <span data-i18n="storyTitle1">Boutique framing.</span><br />
+            <em data-i18n="storyTitle2">Street-ready weight.</em>
+          </h2>
+          <p data-i18n="storyCopy">
+            Inspired by warm editorial lookbooks and dark-silver subculture, ECLIPSE pairs woven black leather cuffs with vintage spiral, star, sun, and bow pendants—priced transparently in DZD.
+          </p>
+          <a class="underlined-link" href="#collection">
+            <span data-i18n="storyLink">Browse collection</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="editorial-plate">
+          <svg viewBox="0 0 600 440" role="img" aria-label="Editorial studio frame for ECLIPSE leather and silver">
+            <rect width="600" height="440" fill="#EDEAE1" />
+            <rect x="28" y="28" width="544" height="384" fill="none" stroke="#6E1A2A" stroke-opacity="0.25" />
+            <circle cx="300" cy="195" r="92" fill="none" stroke="#1C1A19" stroke-width="1.5" stroke-dasharray="6 6" />
+            <path d="M300 112 L318 174 L380 195 L318 216 L300 278 L282 216 L220 195 L282 174 Z" fill="#6E1A2A" fill-opacity="0.88" />
+            <text x="300" y="342" text-anchor="middle" fill="#1C1A19" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="26">
+              Layered cuffs &amp; astral chains
+            </text>
+            <text x="300" y="372" text-anchor="middle" fill="#6F6A66" font-family="DM Sans, sans-serif" font-size="11" letter-spacing="4">
+              READY FOR YOUR OWN STUDIO PHOTOS
+            </text>
+          </svg>
+          <span class="photo-note" data-i18n="storyNote">14 CURATED PIECES</span>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE CATALOG (ALL 14 PRODUCTS) -->
+      <section class="collection-section" id="collection">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="colEyebrow">Drop 01 · Algeria</p>
+              <h2>
+                <span data-i18n="colTitle1">Signature</span>
+                <em data-i18n="colTitle2">catalog.</em>
+              </h2>
+            </div>
+            <p class="section-heading-note" data-i18n="colNote">
+              Bracelets: 1 = 500 DA · 2 = 800 DA · 4 = 1,650 DA (Free Stop Desk). Necklaces: 1 = 1,200 DA (Free Stop Desk).
+            </p>
+          </div>
+
+          <div class="controls-strip">
+            <div class="filter-bar" role="tablist" aria-label="Filter by category">
+              <button class="filter-tab is-active" data-filter="all" role="tab" data-i18n="filterAll">All (14)</button>
+              <button class="filter-tab" data-filter="bracelets" role="tab" data-i18n="filterBracelets">Bracelets (9)</button>
+              <button class="filter-tab" data-filter="necklaces" role="tab" data-i18n="filterNecklaces">Necklaces (5)</button>
+            </div>
+
+            <div class="tier-bar" id="bracelet-tier-bar">
+              <span class="tier-label" data-i18n="tierLabel">Bracelet Tier:</span>
+              <button type="button" class="tier-pill is-active" data-tier="1" data-i18n="tier1">1× (500 DA)</button>
+              <button type="button" class="tier-pill" data-tier="2" data-i18n="tier2">2× (800 DA)</button>
+              <button type="button" class="tier-pill" data-tier="4" data-i18n="tier4">4× (1,650 DA · Free Desk)</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="product-grid"></div>
+
+          <div class="collection-footer">
+            <p data-i18n="colFooterNote">Swap any photo path in CONFIG.products when your own shoots are ready.</p>
+            <a class="button button-dark" href="#order">
+              <span data-i18n="colFooterCta">Go to Stop Desk Checkout</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUOTE -->
+      <section class="quote-section">
+        <div class="quote-content">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote data-i18n="quoteText">Minimalist frames, unmistakable edge.</blockquote>
+          <p data-i18n="quoteSub">Cash on Delivery · Anderson Stop Desk · 58 Wilayas</p>
+        </div>
+      </section>
+
+      <!-- ANDERSON DELIVERY INFO -->
+      <section class="delivery-section section-wrap" id="delivery">
+        <div class="delivery-copy">
+          <p class="eyebrow" data-i18n="delEyebrow">Logistics &amp; trust</p>
+          <h2>
+            <span data-i18n="delTitle1">Stop Desk only.</span><br />
+            <em data-i18n="delTitle2">Zero surprises.</em>
+          </h2>
+          <p data-i18n="delCopy">
+            Dispatched from Mostaganem (27) with Anderson. Every necklace and every 4-piece bracelet bundle automatically qualifies for free Stop Desk delivery. Single or double bracelets use your selected wilaya's Anderson Stop Desk rate.
+          </p>
+          <div class="delivery-details">
+            <div>
+              <span class="detail-label" data-i18n="delLabel1">HUB &amp; MODE</span>
+              <p data-i18n="delVal1">Mostaganem (27)<br />Anderson Stop Desk Only</p>
+            </div>
+            <div>
+              <span class="detail-label" data-i18n="delLabel2">FREE SHIPPING RULE</span>
+              <p data-i18n="delVal2">All Necklaces<br />4× Bracelet Bundles</p>
+            </div>
+          </div>
+          <a class="underlined-link" href="#order">
+            <span data-i18n="delLink">Calculate your wilaya fee</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="editorial-plate">
+          <svg viewBox="0 0 600 420" role="img" aria-label="Anderson Stop Desk coverage map card">
+            <rect width="600" height="420" fill="#EDEAE1" />
+            <rect x="24" y="24" width="552" height="372" fill="#F5F3ED" stroke="#6E1A2A" stroke-opacity="0.3" />
+            <text x="54" y="92" fill="#6E1A2A" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="4">
+              ANDERSON COURIER · DZ-27
+            </text>
+            <text x="54" y="168" fill="#1C1A19" font-family="Playfair Display, Georgia, serif" font-size="46">
+              58 Wilayas
+            </text>
+            <text x="54" y="216" fill="#6F6A66" font-family="DM Sans, sans-serif" font-size="15">
+              Stop Desk pickup only — no home delivery friction.
+            </text>
+            <line x1="54" y1="262" x2="546" y2="262" stroke="#1C1A19" stroke-opacity="0.14" />
+            <text x="54" y="314" fill="#1C1A19" font-family="DM Sans, sans-serif" font-size="13" font-weight="600">
+              • Necklaces (1,200 DA): Free Stop Desk
+            </text>
+            <text x="54" y="346" fill="#1C1A19" font-family="DM Sans, sans-serif" font-size="13" font-weight="600">
+              • 4× Bracelet Bundle (1,650 DA): Free Stop Desk
+            </text>
+          </svg>
+          <span class="photo-note" data-i18n="delNote">STOP DESK ONLY</span>
+        </div>
+      </section>
+
+      <!-- COD CHECKOUT -->
+      <section class="checkout-section" id="order">
+        <div class="checkout-decoration" aria-hidden="true">✦</div>
+        <div class="checkout-inner">
+          <p class="eyebrow eyebrow-light" data-i18n="orderEyebrow">Cash on delivery · Instagram</p>
+          <h2>
+            <span data-i18n="orderTitle1">Place your</span><br />
+            <em data-i18n="orderTitle2">Stop Desk order.</em>
+          </h2>
+          <p class="checkout-copy" data-i18n="orderCopy">
+            Choose any of the 58 wilayas (27 Mostaganem is highlighted). Shipping auto-calculates via Anderson Stop Desk rules.
+          </p>
+
+          <div class="checkout-summary">
+            <div class="checkout-summary-head">
+              <span data-i18n="summaryTitle">Bag Summary</span>
+              <span id="summary-count">0 items</span>
+            </div>
+            <ul class="checkout-items-list" id="checkout-items-list">
+              <li class="checkout-empty-note" data-i18n="summaryEmpty">No items in your bag yet.</li>
+            </ul>
+          </div>
+
+          <div class="order-form">
+            <div class="form-row">
+              <label>
+                <span data-i18n="fieldName">Full Name / الاسم الكامل</span>
+                <input type="text" id="cust-name" name="name" placeholder="Yacine Mansouri" required />
+              </label>
+              <label>
+                <span data-i18n="fieldPhone">Phone (05 / 06 / 07)</span>
+                <input type="tel" id="cust-phone" name="phone" inputmode="numeric" maxlength="10" placeholder="0550123456" dir="ltr" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span data-i18n="fieldWilaya">Wilaya (58) / الولاية</span>
+                <select id="cust-wilaya" name="wilaya" required></select>
+              </label>
+              <label>
+                <span data-i18n="fieldDesk">Anderson Stop Desk / مكتب أندرسون</span>
+                <input type="text" id="cust-desk" name="desk" placeholder="Mostaganem Centre Desk" required />
+              </label>
+            </div>
+
+            <div class="stop-desk-banner">
+              <strong data-i18n="modeTitle">Delivery Mode: Anderson Stop Desk Only</strong>
+              <span id="desk-fee-badge">—</span>
+            </div>
+
+            <div class="totals-box">
+              <div class="total-line">
+                <span data-i18n="labelSubtotal">Subtotal</span>
+                <span id="checkout-subtotal">0 DA</span>
+              </div>
+              <div class="total-line">
+                <span data-i18n="labelShipping">Stop Desk Fee</span>
+                <span id="checkout-shipping">0 DA</span>
+              </div>
+              <div class="total-line grand">
+                <span data-i18n="labelTotal">Total on Delivery</span>
+                <strong id="checkout-total">0 DA</strong>
+              </div>
+            </div>
+
+            <a class="button button-light form-submit" href="https://www.instagram.com/eclipseshop.dz/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="submitBtn">Contact us on Instagram</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home">
+        <span>ECLIPSE</span>
+      </a>
+      <p data-i18n="footerTag">Mostaganem, Algeria · Gothic Leather Bracelets &amp; Y2K Vintage Necklaces.</p>
+      <div class="footer-bottom">
+        <span>© <span id="current-year"></span> ECLIPSE DZ</span>
+        <a href="https://instagram.com/eclipseshop.dz" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="#home" data-i18n="backToTop">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- SLIDE-OVER BAG DRAWER -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="bag-drawer" id="bag-drawer" aria-label="Shopping Bag" aria-hidden="true">
+      <div class="drawer-header">
+        <h3 data-i18n="drawerTitle">Your Bag</h3>
+        <button class="drawer-close" id="close-bag-btn" type="button" aria-label="Close bag">×</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+      <div class="drawer-footer">
+        <div class="drawer-row">
+          <span data-i18n="labelSubtotal">Subtotal</span>
+          <strong id="drawer-subtotal">0 DA</strong>
+        </div>
+        <button class="button button-burgundy" id="proceed-checkout-btn" type="button" style="width:100%;">
+          <span data-i18n="proceedBtn">Proceed to Stop Desk Checkout</span>
+          <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      /* =====================================================================
+         EDITABLE CONFIG BLOCK — Swap image paths, WhatsApp & Anderson fees here
+      ===================================================================== */
+      const CONFIG = {
+        whatsappNumber: "213550000000", // Digits only, no "+" or spaces
+        defaultWilayaCode: "27", // Mostaganem
+        braceletTiers: {
+          1: { qty: 1, price: 500, freeDesk: false },
+          2: { qty: 2, price: 800, freeDesk: false },
+          4: { qty: 4, price: 1650, freeDesk: true },
+        },
+        necklacePrice: 1200,
+        necklaceFreeDesk: true,
+        // Replace `imageUrl` with your own hosted photo path once uploaded (e.g. "./assets/bracelet-1.jpg")
+        products: [
+          // 7 Gothic Leather Bracelets
+          {
+            id: "brace-1",
+            num: "01",
+            category: "bracelets",
+            nameEn: "Quad Woven Gothic Cuff",
+            nameAr: "سوار جلد قوطي رباعي مضفر",
+            subEn: "4-strap matte black leather · Adjustable tie",
+            subAr: "4 طبقات جلد أسود · رباط قابل للتعديل",
+            motif: "weave",
+            imageUrl: "./assets/product-1.jpg",
+          },
+          {
+            id: "brace-2",
+            num: "02",
+            category: "bracelets",
+            nameEn: "Braided Cord Stack Cuff",
+            nameAr: "سوار جلد مزدوج مع ضفيرة",
+            subEn: "Layered cord & smooth leather wrap",
+            subAr: "طبقات جلدية وضفيرة سوداء متينة",
+            motif: "cord",
+            imageUrl: "./assets/product-2.jpg",
+          },
+          {
+            id: "brace-3",
+            num: "03",
+            category: "bracelets",
+            nameEn: "Skull & Hex Stud Cuff",
+            nameAr: "سوار جمجمة ومسامير معدنية",
+            subEn: "Pewter tags, dome & hex studs",
+            subAr: "لوحات معدنية ومسامير داكنة",
+            motif: "skull",
+            imageUrl: "./assets/product-3.jpg",
+          },
+          {
+            id: "brace-4",
+            num: "04",
+            category: "bracelets",
+            nameEn: "Court Emblem Leather Cuff",
+            nameAr: "سوار رياضي جلدي متعدد",
+            subEn: "Dark metal sports charms on black leather",
+            subAr: "رموز رياضية معدنية على جلد أسود",
+            motif: "emblem",
+            imageUrl: "./assets/product-4.jpg",
+          },
+          {
+            id: "brace-5",
+            num: "05",
+            category: "bracelets",
+            nameEn: "Wing & Infinity Wrap Cuff",
+            nameAr: "سوار الجناح والإنفينيتي",
+            subEn: "Feather wing charm & dual infinity links",
+            subAr: "رمز الجناح وروابط إنفينيتي مزدوجة",
+            motif: "wing",
+            imageUrl: "./assets/product-5.jpg",
+          },
+          {
+            id: "brace-6",
+            num: "06",
+            category: "bracelets",
+            nameEn: "Spike & Star Punk Cuff",
+            nameAr: "سوار المسامير والنجوم",
+            subEn: "Conical spikes, skulls & star plates",
+            subAr: "مسامير مخروطية وجماجم ونجوم",
+            motif: "spike",
+            imageUrl: "./assets/product-6.jpg",
+          },
+          {
+            id: "brace-7",
+            num: "07",
+            category: "bracelets",
+            nameEn: "Relic Skull Bead Cuff",
+            nameAr: "سوار الجماجم والخرز المعدني",
+            subEn: "Sculpted dark skulls & brushed rings",
+            subAr: "جماجم منحوتة وحلقات فضية داكنة",
+            motif: "relic",
+            imageUrl: "./assets/product-7.jpg",
+          },
+          {
+            id: "brace-8",
+            num: "08",
+            category: "bracelets",
+            nameEn: "Gothic Leather Cuff",
+            nameAr: "سوار جلد قوطي",
+            subEn: "Black woven leather · Pewter hardware",
+            subAr: "جلد أسود مضفر · إكسسوارات فضية داكنة",
+            motif: "skull",
+            imageUrl: "./assets/product-8.jpg",
+          },
+          {
+            id: "brace-9",
+            num: "09",
+            category: "bracelets",
+            nameEn: "Punk Leather Bracelet",
+            nameAr: "سوار جلد بانك",
+            subEn: "Black leather · Adjustable metal details",
+            subAr: "جلد أسود · تفاصيل معدنية قابلة للتعديل",
+            motif: "spike",
+            imageUrl: "./assets/product-9.jpg",
+          },
+
+          // 7 Y2K Vintage Necklaces
+          {
+            id: "neck-1",
+            num: "10",
+            category: "necklaces",
+            nameEn: "Spiral Star Pendant",
+            nameAr: "قلادة النجمة الحلزونية",
+            subEn: "Silver star pendant · Fine chain",
+            subAr: "قلادة نجمة فضية · سلسلة رفيعة",
+            motif: "star",
+            imageUrl: "./assets/necklace-1.jpg",
+          },
+          {
+            id: "neck-2",
+            num: "11",
+            category: "necklaces",
+            nameEn: "Twin Star Pendant",
+            nameAr: "قلادة النجمة المزدوجة",
+            subEn: "Double-star charm · Silver chain",
+            subAr: "قلادة نجمتين فضية · سلسلة فضية",
+            motif: "star",
+            imageUrl: "./assets/necklace-2.jpg",
+          },
+          {
+            id: "neck-3",
+            num: "12",
+            category: "necklaces",
+            nameEn: "Liquid Ribbon Bow",
+            nameAr: "قلادة الفيونكة الانسيابية",
+            subEn: "Sculpted silver bow · Fine chain",
+            subAr: "فيونكة فضية منحوتة · سلسلة رفيعة",
+            motif: "bow",
+            imageUrl: "./assets/necklace-3.jpg",
+          },
+          {
+            id: "neck-4",
+            num: "13",
+            category: "necklaces",
+            nameEn: "Laurel Bow Charm",
+            nameAr: "قلادة الإكليل والفيونكة",
+            subEn: "Wreath charm with bow · Silver chain",
+            subAr: "إكليل فضي مع فيونكة · سلسلة فضية",
+            motif: "wreath",
+            imageUrl: "./assets/necklace-4.jpg",
+          },
+          {
+            id: "neck-5",
+            num: "14",
+            category: "necklaces",
+            nameEn: "Solar Swirl Pendant",
+            nameAr: "قلادة الشمس الحلزونية",
+            subEn: "Radiant sun pendant · Silver chain",
+            subAr: "قلادة شمسية · سلسلة فضية",
+            motif: "sun",
+            imageUrl: "./assets/necklace-5.jpg",
+          },
+        ],
+        // Anderson Stop Desk fees (DZD) — adjust any wilaya freely
+        wilayas: [
+          { code: "01", en: "Adrar", ar: "أدرار", desk: 850 },
+          { code: "02", en: "Chlef", ar: "الشلف", desk: 450 },
+          { code: "03", en: "Laghouat", ar: "الأغواط", desk: 650 },
+          { code: "04", en: "Oum El Bouaghi", ar: "أم البواقي", desk: 550 },
+          { code: "05", en: "Batna", ar: "باتنة", desk: 550 },
+          { code: "06", en: "Béjaïa", ar: "بجاية", desk: 500 },
+          { code: "07", en: "Biskra", ar: "بسكرة", desk: 600 },
+          { code: "08", en: "Béchar", ar: "بشار", desk: 750 },
+          { code: "09", en: "Blida", ar: "البليدة", desk: 400 },
+          { code: "10", en: "Bouira", ar: "البويرة", desk: 450 },
+          { code: "11", en: "Tamanrasset", ar: "تمنراست", desk: 950 },
+          { code: "12", en: "Tébessa", ar: "تبسة", desk: 600 },
+          { code: "13", en: "Tlemcen", ar: "تلمسان", desk: 500 },
+          { code: "14", en: "Tiaret", ar: "تيارت", desk: 500 },
+          { code: "15", en: "Tizi Ouzou", ar: "تيزي وزو", desk: 450 },
+          { code: "16", en: "Algiers", ar: "الجزائر", desk: 400 },
+          { code: "17", en: "Djelfa", ar: "الجلفة", desk: 600 },
+          { code: "18", en: "Jijel", ar: "جيجل", desk: 500 },
+          { code: "19", en: "Sétif", ar: "سطيف", desk: 500 },
+          { code: "20", en: "Saïda", ar: "سعيدة", desk: 500 },
+          { code: "21", en: "Skikda", ar: "سكيكدة", desk: 500 },
+          { code: "22", en: "Sidi Bel Abbès", ar: "سيدي بلعباس", desk: 450 },
+          { code: "23", en: "Annaba", ar: "عنابة", desk: 550 },
+          { code: "24", en: "Guelma", ar: "قالمة", desk: 550 },
+          { code: "25", en: "Constantine", ar: "قسنطينة", desk: 500 },
+          { code: "26", en: "Médéa", ar: "المدية", desk: 450 },
+          { code: "27", en: "Mostaganem", ar: "مستغانم", desk: 300 },
+          { code: "28", en: "M'Sila", ar: "المسيلة", desk: 550 },
+          { code: "29", en: "Mascara", ar: "معسكر", desk: 400 },
+          { code: "30", en: "Ouargla", ar: "ورقلة", desk: 650 },
+          { code: "31", en: "Oran", ar: "وهران", desk: 350 },
+          { code: "32", en: "El Bayadh", ar: "البيض", desk: 650 },
+          { code: "33", en: "Illizi", ar: "إليزي", desk: 1000 },
+          { code: "34", en: "Bordj Bou Arréridj", ar: "برج بوعريريج", desk: 500 },
+          { code: "35", en: "Boumerdès", ar: "بومرداس", desk: 450 },
+          { code: "36", en: "El Tarf", ar: "الطارف", desk: 550 },
+          { code: "37", en: "Tindouf", ar: "تندوف", desk: 950 },
+          { code: "38", en: "Tissemsilt", ar: "تيسمسيلت", desk: 500 },
+          { code: "39", en: "El Oued", ar: "الوادي", desk: 650 },
+          { code: "40", en: "Khenchela", ar: "خنشلة", desk: 550 },
+          { code: "41", en: "Souk Ahras", ar: "سوق أهراس", desk: 550 },
+          { code: "42", en: "Tipaza", ar: "تيبازة", desk: 400 },
+          { code: "43", en: "Mila", ar: "ميلة", desk: 500 },
+          { code: "44", en: "Aïn Defla", ar: "عين الدفلى", desk: 450 },
+          { code: "45", en: "Naâma", ar: "النعامة", desk: 650 },
+          { code: "46", en: "Aïn Témouchent", ar: "عين تموشنت", desk: 450 },
+          { code: "47", en: "Ghardaïa", ar: "غرداية", desk: 650 },
+          { code: "48", en: "Relizane", ar: "غليزان", desk: 400 },
+          { code: "49", en: "Timimoun", ar: "تيميمون", desk: 850 },
+          { code: "50", en: "Bordj Badji Mokhtar", ar: "برج باجي مختار", desk: 1000 },
+          { code: "51", en: "Ouled Djellal", ar: "أولاد جلال", desk: 600 },
+          { code: "52", en: "Béni Abbès", ar: "بني عباس", desk: 800 },
+          { code: "53", en: "In Salah", ar: "إن صالح", desk: 900 },
+          { code: "54", en: "In Guezzam", ar: "إن قزام", desk: 1000 },
+          { code: "55", en: "Touggourt", ar: "تقرت", desk: 650 },
+          { code: "56", en: "Djanet", ar: "جانت", desk: 1000 },
+          { code: "57", en: "El M'Ghair", ar: "المغير", desk: 650 },
+          { code: "58", en: "El Meniaa", ar: "المنيعة", desk: 750 },
+        ],
+      };
+
+      const I18N = {
+        en: {
+          navCollection: "Collection",
+          navStory: "Story",
+          navDelivery: "Anderson Stop Desk",
+          navOrder: "Order ↗",
+          bagLabel: "Bag",
+          heroEyebrow: "MOSTAGANEM (27) · 58 WILAYAS STOP DESK",
+          heroLine1: "Dark leather,",
+          heroLine2: "Y2K silver.",
+          heroCopy: "Gothic leather bracelets and vintage celestial necklaces curated for Algerian youth. Stop Desk delivery across all 58 wilayas via Anderson.",
+          heroCta: "Shop All 14 Pieces",
+          heroSecondary: "COD Checkout",
+          crestOrigin: "Origin · Mostaganem",
+          crestCourier: "Anderson Stop Desk",
+          heroScroll: "SCROLL TO CATALOG",
+          heroBarRight: "FREE STOP DESK ON NECKLACES & 4-PC BRACELET SETS",
+          storyEyebrow: "Editorial restraint",
+          storyTitle1: "Boutique framing.",
+          storyTitle2: "Street-ready weight.",
+          storyCopy: "Inspired by warm editorial lookbooks and dark-silver subculture, ECLIPSE pairs woven black leather cuffs with vintage spiral, star, sun, and bow pendants—priced transparently in DZD.",
+          storyLink: "Browse collection",
+          storyNote: "14 CURATED PIECES",
+          colEyebrow: "Drop 01 · Algeria",
+          colTitle1: "Signature",
+          colTitle2: "catalog.",
+          colNote: "Bracelets: 1 = 500 DA · 2 = 800 DA · 4 = 1,650 DA (Free Stop Desk). Necklaces: 1 = 1,200 DA (Free Stop Desk).",
+          filterAll: "All (14)",
+          filterBracelets: "Bracelets (9)",
+          filterNecklaces: "Necklaces (5)",
+          tierLabel: "Bracelet Tier:",
+          tier1: "1× (500 DA)",
+          tier2: "2× (800 DA)",
+          tier4: "4× (1,650 DA · Free Desk)",
+          addToBag: "Add to Bag",
+          freeDeskTag: "Free Stop Desk",
+          deskFeeTag: "Stop Desk Fee",
+          colFooterNote: "Swap any imageUrl in CONFIG.products when your own studio photos are ready.",
+          colFooterCta: "Go to Stop Desk Checkout",
+          quoteText: "Minimalist frames, unmistakable edge.",
+          quoteSub: "Cash on Delivery · Anderson Stop Desk · 58 Wilayas",
+          delEyebrow: "Logistics & trust",
+          delTitle1: "Stop Desk only.",
+          delTitle2: "Zero surprises.",
+          delCopy: "Dispatched from Mostaganem (27) with Anderson. Every necklace and every 4-piece bracelet bundle automatically qualifies for free Stop Desk delivery.",
+          delLabel1: "HUB & MODE",
+          delVal1: "Mostaganem (27)<br />Anderson Stop Desk Only",
+          delLabel2: "FREE SHIPPING RULE",
+          delVal2: "All Necklaces<br />4× Bracelet Bundles",
+          delLink: "Calculate your wilaya fee",
+          delNote: "STOP DESK ONLY",
+          orderEyebrow: "Cash on delivery · Instagram",
+          orderTitle1: "Place your",
+          orderTitle2: "Stop Desk order.",
+          orderCopy: "Choose any of the 58 wilayas (27 Mostaganem is highlighted). Shipping auto-calculates via Anderson Stop Desk rules.",
+          summaryTitle: "Bag Summary",
+          summaryEmpty: "No items in your bag yet.",
+          fieldName: "Full Name / الاسم الكامل",
+          fieldPhone: "Phone (05 / 06 / 07)",
+          fieldWilaya: "Wilaya (58) / الولاية",
+          fieldDesk: "Anderson Stop Desk / مكتب أندرسون",
+          modeTitle: "Delivery Mode: Anderson Stop Desk Only",
+          labelSubtotal: "Subtotal",
+          labelShipping: "Stop Desk Fee",
+          labelTotal: "Total on Delivery",
+          submitBtn: "Contact us on Instagram",
+          footerTag: "Mostaganem, Algeria · Gothic Leather Bracelets & Y2K Vintage Necklaces.",
+          backToTop: "Back to top ↑",
+          drawerTitle: "Your Bag",
+          drawerEmpty: "Your bag is empty.",
+          proceedBtn: "Proceed to Stop Desk Checkout",
+          remove: "Remove",
+          freeLabel: "FREE (0 DA)",
+          addedToast: "Added to bag",
+        },
+        ar: {
+          navCollection: "المجموعة",
+          navStory: "القصة",
+          navDelivery: "مكتب أندرسون",
+          navOrder: "اطلب ↗",
+          bagLabel: "الحقيبة",
+          heroEyebrow: "مستغانم (27) · توصيل مكتب 58 ولاية",
+          heroLine1: "جلد داكن،",
+          heroLine2: "فضة Y2K.",
+          heroCopy: "أساور جلدية قوطية وقلائد عتيقة للشباب الجزائري. التوصيل لمكتب أندرسون فقط عبر 58 ولاية.",
+          heroCta: "تصفّح القطع الـ 14",
+          heroSecondary: "إتمام الطلب",
+          crestOrigin: "الانطلاق · مستغانم",
+          crestCourier: "مكتب أندرسون",
+          heroScroll: "مرّر للكتالوج",
+          heroBarRight: "توصيل مجاني للمكتب على القلائد وباقة 4 أساور",
+          storyEyebrow: "أناقة تحريرية",
+          storyTitle1: "تأطير راقٍ.",
+          storyTitle2: "حضور يومي.",
+          storyCopy: "يجمع إكليبس بين الأساور الجلدية السوداء وقلائد النجوم والدوامات والفيونكات بأسعار واضحة بالدينار الجزائري.",
+          storyLink: "استكشف المجموعة",
+          storyNote: "14 قطعة مختارة",
+          colEyebrow: "الإصدار 01 · الجزائر",
+          colTitle1: "الكتالوج",
+          colTitle2: "الكامل.",
+          colNote: "الأساور: 1 = 500 دج · 2 = 800 دج · 4 = 1,650 دج (توصيل مجاني). القلائد: 1 = 1,200 دج (توصيل مجاني).",
+          filterAll: "الكل (14)",
+          filterBracelets: "أساور (9)",
+          filterNecklaces: "قلائد (5)",
+          tierLabel: "باقة الأساور:",
+          tier1: "1× (500 دج)",
+          tier2: "2× (800 دج)",
+          tier4: "4× (1,650 دج · مجاني)",
+          addToBag: "أضف للحقيبة",
+          freeDeskTag: "توصيل مجاني للمكتب",
+          deskFeeTag: "حسب الولاية",
+          colFooterNote: "يمكنك استبدال imageUrl في CONFIG.products بصورك الخاصة عند جاهزيتها.",
+          colFooterCta: "الانتقال إلى الطلب",
+          quoteText: "إطار هادئ ولمسة لا تُنسى.",
+          quoteSub: "الدفع عند الاستلام · وكالة أندرسون · 58 ولاية",
+          delEyebrow: "الشحن والثقة",
+          delTitle1: "مكتب التوصيل فقط.",
+          delTitle2: "وضوح كامل.",
+          delCopy: "الشحن من مستغانم (27) عبر وكالة أندرسون. كل القلائد وباقة 4 أساور تشمل توصيلاً مجانياً للمكتب تلقائياً.",
+          delLabel1: "المركز والنظام",
+          delVal1: "مستغانم (27)<br />مكتب أندرسون فقط",
+          delLabel2: "التوصيل المجاني",
+          delVal2: "جميع القلائد<br />باقة 4 أساور",
+          delLink: "احسب سعر ولايتك",
+          delNote: "مكتب التوصيل فقط",
+          orderEyebrow: "الدفع عند الاستلام · إنستغرام",
+          orderTitle1: "أكمل طلبك",
+          orderTitle2: "إلى المكتب.",
+          orderCopy: "اختر ولايتك من بين 58 ولاية (مستغانم 27 محددة مسبقاً). يُحسب سعر المكتب تلقائياً.",
+          summaryTitle: "ملخص الحقيبة",
+          summaryEmpty: "لا توجد قطع في الحقيبة بعد.",
+          fieldName: "الاسم الكامل",
+          fieldPhone: "رقم الهاتف (05 / 06 / 07)",
+          fieldWilaya: "الولاية (58)",
+          fieldDesk: "مكتب أندرسون المطلوب",
+          modeTitle: "نظام التوصيل: مكتب أندرسون فقط",
+          labelSubtotal: "المجموع الفرعي",
+          labelShipping: "سعر مكتب التوصيل",
+          labelTotal: "المجموع عند الاستلام",
+          submitBtn: "تواصل معنا عبر إنستغرام",
+          footerTag: "مستغانم، الجزائر · أساور جلدية قوطية وقلائد Y2K.",
+          backToTop: "العودة للأعلى ↑",
+          drawerTitle: "حقيبتك",
+          drawerEmpty: "حقيبتك فارغة.",
+          proceedBtn: "متابعة الطلب للمكتب",
+          remove: "حذف",
+          freeLabel: "مجاني (0 دج)",
+          addedToast: "تمت الإضافة إلى الحقيبة",
+        },
+      };
+
+      let lang = "en";
+      let activeFilter = "all";
+      let braceletTier = 1;
+      let bag = [];
+
+      const fmtDA = (n) => `${n.toLocaleString("en-US")} DA`;
+      const t = (key) => I18N[lang][key] || key;
+
+      function renderProductMockupSvg(product) {
+        const isBracelet = product.category === "bracelets";
+        const bg = isBracelet ? "#242120" : "#EAE6DC";
+        const accent = isBracelet ? "#E4CFD4" : "#6E1A2A";
+        const stroke = isBracelet ? "#F5F3ED" : "#1C1A19";
+        return `
+          <svg viewBox="0 0 400 500" aria-hidden="true">
+            <rect width="400" height="500" fill="${bg}" />
+            <rect x="22" y="22" width="356" height="456" fill="none" stroke="${accent}" stroke-opacity="0.35" />
+            ${
+              isBracelet
+                ? `<g stroke="${stroke}" stroke-width="6" fill="none" stroke-linecap="round">
+                    <path d="M75 215 Q200 175 325 215" />
+                    <path d="M75 248 Q200 208 325 248" stroke-dasharray="14 8" />
+                    <path d="M75 281 Q200 241 325 281" />
+                    <circle cx="200" cy="248" r="24" fill="#6E1A2A" stroke="${accent}" stroke-width="2" />
+                   </g>`
+                : `<g stroke="${stroke}" stroke-width="2.5" fill="none">
+                    <path d="M120 40 Q200 190 200 230 Q200 190 280 40" />
+                    <circle cx="200" cy="278" r="56" stroke="${accent}" />
+                    <circle cx="200" cy="278" r="26" />
+                    <path d="M200 214 L214 264 L264 278 L214 292 L200 342 L186 292 L136 278 L186 264 Z" fill="#6E1A2A" fill-opacity="0.22" />
+                   </g>`
+            }
+            <text x="200" y="426" text-anchor="middle" fill="${accent}" font-family="DM Sans, sans-serif" font-size="11" letter-spacing="3">
+              ${isBracelet ? "GOTHIC LEATHER" : "Y2K VINTAGE"}
+            </text>
+          </svg>
+        `;
+      }
+
+      function getProductPrice(product) {
+        if (product.category === "bracelets") {
+          return CONFIG.braceletTiers[braceletTier].price;
+        }
+        return CONFIG.necklacePrice;
+      }
+
+      function applyTranslations() {
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (I18N[lang][key] !== undefined) el.innerHTML = I18N[lang][key];
+        });
+        renderWilayas();
+        renderProducts();
+        renderBag();
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById("product-grid");
+        const list =
+          activeFilter === "all"
+            ? CONFIG.products
+            : CONFIG.products.filter((p) => p.category === activeFilter);
+
+        grid.innerHTML = list
+          .map((p, i) => {
+            const name = lang === "ar" ? p.nameAr : p.nameEn;
+            const sub = lang === "ar" ? p.subAr : p.subEn;
+            const price = getProductPrice(p);
+            const isFreeDesk =
+              p.category === "necklaces"
+                ? CONFIG.necklaceFreeDesk
+                : CONFIG.braceletTiers[braceletTier].freeDesk;
+            const offset = activeFilter === "all" && i % 3 === 1;
+
+            return `
+              <article class="product-card ${offset ? "is-offset" : ""}">
+                <div class="product-visual-wrap">
+                  ${renderProductMockupSvg(p)}
+                  ${p.imageUrl ? `<img src="${p.imageUrl}" alt="${name}" loading="lazy" />` : ""}
+                  <span class="piece-number">${p.num}</span>
+                  <span class="piece-tag">${isFreeDesk ? t("freeDeskTag") : t("deskFeeTag")}</span>
+                </div>
+                <div class="product-meta">
+                  <h3 class="product-title">${name}</h3>
+                  <span class="product-price">${fmtDA(price)}</span>
+                </div>
+                <p class="product-sub">${sub}</p>
+                ${
+                  p.category === "bracelets"
+                    ? `<div class="bundle-row">
+                        <button type="button" class="bundle-btn ${braceletTier === 1 ? "is-selected" : ""}" onclick="setBraceletTier(1)">1× 500</button>
+                        <button type="button" class="bundle-btn ${braceletTier === 2 ? "is-selected" : ""}" onclick="setBraceletTier(2)">2× 800</button>
+                        <button type="button" class="bundle-btn ${braceletTier === 4 ? "is-selected" : ""}" onclick="setBraceletTier(4)">4× 1650 · Free</button>
+                      </div>`
+                    : ""
+                }
+                <button type="button" class="add-to-bag-btn" onclick="addToBag('${p.id}')">
+                  <span>${t("addToBag")}</span>
+                  <span aria-hidden="true">+</span>
+                </button>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function renderWilayas() {
+        const sel = document.getElementById("cust-wilaya");
+        const current = sel.value || CONFIG.defaultWilayaCode;
+        sel.innerHTML = CONFIG.wilayas
+          .map(
+            (w) =>
+              `<option value="${w.code}">${w.code} — ${lang === "ar" ? w.ar : w.en} (${fmtDA(w.desk)})</option>`
+          )
+          .join("");
+        sel.value = current;
+      }
+
+      function computeShipping() {
+        if (bag.length === 0) return 0;
+        const hasFreeItem = bag.some((item) => item.freeDesk);
+        if (hasFreeItem) return 0;
+        const code = document.getElementById("cust-wilaya").value;
+        const w = CONFIG.wilayas.find((x) => x.code === code) || CONFIG.wilayas[0];
+        return w.desk;
+      }
+
+      function renderBag() {
+        const totalQty = bag.reduce((s, i) => s + i.qty, 0);
+        const subtotal = bag.reduce((s, i) => s + i.price, 0);
+        const shipping = computeShipping();
+        const total = subtotal + shipping;
+
+        document.getElementById("bag-count").textContent = totalQty;
+        document.getElementById("summary-count").textContent = `${totalQty}`;
+        document.getElementById("drawer-subtotal").textContent = fmtDA(subtotal);
+        document.getElementById("checkout-subtotal").textContent = fmtDA(subtotal);
+        document.getElementById("checkout-shipping").textContent =
+          bag.length === 0 ? "0 DA" : shipping === 0 ? t("freeLabel") : fmtDA(shipping);
+        document.getElementById("desk-fee-badge").textContent =
+          bag.length === 0 ? "—" : shipping === 0 ? t("freeLabel") : fmtDA(shipping);
+        document.getElementById("checkout-total").textContent = fmtDA(total);
+
+        const drawerBody = document.getElementById("drawer-body");
+        const summaryList = document.getElementById("checkout-items-list");
+
+        if (bag.length === 0) {
+          drawerBody.innerHTML = `<div class="bag-empty">${t("drawerEmpty")}</div>`;
+          summaryList.innerHTML = `<li class="checkout-empty-note">${t("summaryEmpty")}</li>`;
+          return;
+        }
+
+        drawerBody.innerHTML = bag
+          .map(
+            (item, idx) => `
+              <div class="bag-item">
+                <div>
+                  <p class="bag-item-title">${lang === "ar" ? item.nameAr : item.nameEn}</p>
+                  <div class="bag-item-meta">${item.tierLabel} · ${fmtDA(item.price)}</div>
+                  <div class="bag-item-controls">
+                    <div class="qty-stepper">
+                      <button type="button" onclick="changeBagQty(${idx}, -1)">−</button>
+                      <span>${item.qty}</span>
+                      <button type="button" onclick="changeBagQty(${idx}, 1)">+</button>
+                    </div>
+                    <button type="button" class="remove-btn" onclick="removeBagItem(${idx})">${t("remove")}</button>
+                  </div>
+                </div>
+              </div>
+            `
+          )
+          .join("");
+
+        summaryList.innerHTML = bag
+          .map(
+            (item) => `
+              <li>
+                <span>${lang === "ar" ? item.nameAr : item.nameEn} (${item.tierLabel})</span>
+                <span>${fmtDA(item.price)}</span>
+              </li>
+            `
+          )
+          .join("");
+      }
+
+      window.setBraceletTier = (tier) => {
+        braceletTier = tier;
+        document.querySelectorAll(".tier-pill").forEach((btn) => {
+          btn.classList.toggle("is-active", Number(btn.dataset.tier) === tier);
+        });
+        renderProducts();
+      };
+
+      window.addToBag = (id) => {
+        const p = CONFIG.products.find((x) => x.id === id);
+        if (!p) return;
+        const isBracelet = p.category === "bracelets";
+        const tierInfo = isBracelet ? CONFIG.braceletTiers[braceletTier] : null;
+        const price = isBracelet ? tierInfo.price : CONFIG.necklacePrice;
+        const qty = isBracelet ? tierInfo.qty : 1;
+        const freeDesk = isBracelet ? tierInfo.freeDesk : CONFIG.necklaceFreeDesk;
+        const tierLabel = isBracelet ? `${qty}× Bracelet Bundle` : "1× Necklace";
+
+        bag.push({
+          id: p.id,
+          nameEn: p.nameEn,
+          nameAr: p.nameAr,
+          tierLabel,
+          price,
+          qty,
+          freeDesk,
+        });
+        renderBag();
+        const toast = document.getElementById("toast");
+        toast.textContent = `${t("addedToast")} — ${lang === "ar" ? p.nameAr : p.nameEn}`;
+        toast.classList.add("is-visible");
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2200);
+      };
+
+      window.changeBagQty = (idx, delta) => {
+        const item = bag[idx];
+        if (!item) return;
+        const unit = item.price / item.qty;
+        item.qty += delta;
+        if (item.qty <= 0) {
+          bag.splice(idx, 1);
+        } else {
+          item.price = Math.round(unit * item.qty);
+        }
+        renderBag();
+      };
+
+      window.removeBagItem = (idx) => {
+        bag.splice(idx, 1);
+        renderBag();
+      };
+
+      // Filter tabs
+      document.querySelectorAll(".filter-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll(".filter-tab").forEach((t) => t.classList.remove("is-active"));
+          tab.classList.add("is-active");
+          activeFilter = tab.dataset.filter;
+          renderProducts();
+        });
+      });
+
+      // Top tier pills
+      document.querySelectorAll(".tier-pill").forEach((btn) => {
+        btn.addEventListener("click", () => setBraceletTier(Number(btn.dataset.tier)));
+      });
+
+      // Language switcher
+      document.getElementById("lang-toggle").addEventListener("click", () => {
+        lang = lang === "en" ? "ar" : "en";
+        applyTranslations();
+      });
+
+      // Drawer
+      const backdrop = document.getElementById("drawer-backdrop");
+      const drawer = document.getElementById("bag-drawer");
+      const openDrawer = () => {
+        backdrop.classList.add("is-open");
+        drawer.classList.add("is-open");
+        drawer.setAttribute("aria-hidden", "false");
+      };
+      const closeDrawer = () => {
+        backdrop.classList.remove("is-open");
+        drawer.classList.remove("is-open");
+        drawer.setAttribute("aria-hidden", "true");
+      };
+      document.getElementById("open-bag-btn").addEventListener("click", openDrawer);
+      document.getElementById("close-bag-btn").addEventListener("click", closeDrawer);
+      backdrop.addEventListener("click", closeDrawer);
+      document.getElementById("proceed-checkout-btn").addEventListener("click", () => {
+        closeDrawer();
+        document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // Mobile nav
+      const menuToggle = document.getElementById("menu-toggle");
+      const primaryNav = document.getElementById("primary-nav");
+      menuToggle.addEventListener("click", () => {
+        const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!expanded));
+        primaryNav.classList.toggle("is-open", !expanded);
+      });
+      primaryNav.addEventListener("click", (e) => {
+        if (e.target.closest("a")) {
+          menuToggle.setAttribute("aria-expanded", "false");
+          primaryNav.classList.remove("is-open");
+        }
+      });
+
+      // Wilaya fee change
+      document.getElementById("cust-wilaya").addEventListener("change", renderBag);
+
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+      applyTranslations();
+    </script>
+  </body>
+</html>
