@@ -1042,7 +1042,8 @@
         transition: transform 0.38s var(--ease);
       }
       html[dir="rtl"] .bag-drawer { transform: translateX(-100%); }
-      .bag-drawer.is-open { transform: translateX(0); }
+      .bag-drawer.is-open,
+      html[dir="rtl"] .bag-drawer.is-open { transform: translateX(0); }
 
       .drawer-header {
         padding: 22px 24px;
@@ -2112,6 +2113,16 @@
         return w.desk;
       }
 
+      function getBagTierLabel(item) {
+        if (lang === "ar") {
+          const itemName = item.category === "bracelets" ? "سوار" : "قلادة";
+          return `${item.qty}× ${itemName}`;
+        }
+        return item.category === "bracelets"
+          ? `${item.qty}× Bracelet Bundle`
+          : `${item.qty}× Necklace`;
+      }
+
       function renderBag() {
         const totalQty = bag.reduce((s, i) => s + i.qty, 0);
         const subtotal = bag.reduce((s, i) => s + i.price, 0);
@@ -2139,11 +2150,13 @@
 
         drawerBody.innerHTML = bag
           .map(
-            (item, idx) => `
+            (item, idx) => {
+              const tierLabel = getBagTierLabel(item);
+              return `
               <div class="bag-item">
                 <div>
                   <p class="bag-item-title">${lang === "ar" ? item.nameAr : item.nameEn}</p>
-                  <div class="bag-item-meta">${item.tierLabel} · ${fmtDA(item.price)}</div>
+                  <div class="bag-item-meta"><span dir="auto">${tierLabel}</span> · <bdi dir="ltr">${fmtDA(item.price)}</bdi></div>
                   <div class="bag-item-controls">
                     <div class="qty-stepper">
                       <button type="button" onclick="changeBagQty(${idx}, -1)">−</button>
@@ -2154,18 +2167,22 @@
                   </div>
                 </div>
               </div>
-            `
+            `;
+            }
           )
           .join("");
 
         summaryList.innerHTML = bag
           .map(
-            (item) => `
+            (item) => {
+              const tierLabel = getBagTierLabel(item);
+              return `
               <li>
-                <span>${lang === "ar" ? item.nameAr : item.nameEn} (${item.tierLabel})</span>
-                <span>${fmtDA(item.price)}</span>
+                <span>${lang === "ar" ? item.nameAr : item.nameEn} (<bdi dir="auto">${tierLabel}</bdi>)</span>
+                <bdi dir="ltr">${fmtDA(item.price)}</bdi>
               </li>
-            `
+            `;
+            }
           )
           .join("");
       }
@@ -2186,13 +2203,11 @@
         const price = isBracelet ? tierInfo.price : CONFIG.necklacePrice;
         const qty = isBracelet ? tierInfo.qty : 1;
         const freeDesk = isBracelet ? tierInfo.freeDesk : CONFIG.necklaceFreeDesk;
-        const tierLabel = isBracelet ? `${qty}× Bracelet Bundle` : "1× Necklace";
-
         bag.push({
           id: p.id,
+          category: p.category,
           nameEn: p.nameEn,
           nameAr: p.nameAr,
-          tierLabel,
           price,
           qty,
           freeDesk,
